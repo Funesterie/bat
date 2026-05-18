@@ -31,6 +31,10 @@
   ],
   "author": "funeste38",
   "license": "MIT",
+  "funding": {
+    "type": "custom",
+    "url": "https://paypal.me/funeste38"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/jEFFLEZ/bat.git"

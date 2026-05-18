@@ -10,9 +10,20 @@
     "lint": "echo 'no lint'",
     "test": "node test/basic.test.js"
   },
-  "keywords": ["bat","sonar","telemetry","backoff","fangs","wings"],
+  "keywords": [
+    "bat",
+    "sonar",
+    "telemetry",
+    "backoff",
+    "fangs",
+    "wings"
+  ],
   "author": "funeste38",
   "license": "MIT",
+  "funding": {
+    "type": "custom",
+    "url": "https://paypal.me/funeste38"
+  },
   "devDependencies": {
     "@types/node": "^20.0.0",
     "ts-node": "^10.9.2",
